@@ -151,6 +151,7 @@ func initialize(grounds,camera):
     flashlight.hide()
     mirror=SubViewport.new()
     mirror.size=Vector2i(448,576)
+    mirror.positional_shadow_atlas_16_bits=get_viewport().positional_shadow_atlas_16_bits
     mirror.render_target_update_mode=SubViewport.UPDATE_DISABLED
     add_child(mirror)
     mirror.world_3d=get_viewport().world_3d
