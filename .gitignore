@@ -1,0 +1,8 @@
+/build/
+/game/.godot/
+/game/data/
+/work/
+/qa/
+__pycache__/
+*.pyc
+*.tmp
