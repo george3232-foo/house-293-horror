@@ -1,0 +1,17 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://estate.gd" id="1_dusk"]
+
+[node name="AfterTheRain" type="Node3D"]
+script = ExtResource("1_dusk")
+
+[node name="StreetCamera" type="Camera3D" parent="."]
+current = true
+near = 0.038
+far = 135.0
+
+[node name="Dusk" type="WorldEnvironment" parent="."]
+
+[node name="District" type="Node3D" parent="."]
+
+[node name="FieldNotes" type="CanvasLayer" parent="."]

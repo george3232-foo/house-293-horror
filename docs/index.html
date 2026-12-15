@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#080e12">
+<title>House 293 · The Eighth Step</title>
+<meta name="description" content="Return to a house marked for demolition in this first-person ghost story. Play in your browser.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="site.css">
+<script src="house.js" defer></script>
+<script src="play.js" defer></script>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="House 293 game">WebGL 2 is required.</canvas>
+<section id="cover">
+  <header><svg viewBox="0 0 88 46" width="62" aria-hidden="true"><path stroke="currentColor" stroke-width="2" d="M8 9l3 35M18 4l3 37M28 6l3 34M38 3l3 36M48 7l3 31M58 4l3 32M68 5l3 30"/><path d="M1 45 85 5" stroke="#b46048" stroke-width="3"/></svg><span>House 293</span></header>
+  <main>
+    <h1>The Eighth<br>Step</h1>
+    <p class="story">At first light, they’ll tear down the house.<br>You have one night to find the last recording.</p>
+    <button id="start">Play in browser <span>→</span></button>
+    <div id="meter" hidden><progress id="progress" max="1" value="0"></progress></div>
+    <p id="state" role="status">WebGL 2 &nbsp; · &nbsp; About 324 MiB on first visit</p>
+  </main>
+  <footer><span class="keys">WASD &nbsp; Walk &nbsp; / &nbsp; E &nbsp; Use &nbsp; / &nbsp; F &nbsp; Light &nbsp; / &nbsp; H &nbsp; Hint &nbsp; / &nbsp; Esc &nbsp; Pause</span><span class="touchhint">Use the left stick to walk. Drag to look.</span><nav><a href="credits/CREDITS.txt" target="_blank" rel="noopener">Credits</a><a href="https://github.com/george3232-foo/house-293-horror" target="_blank" rel="noopener">Source ↗</a></nav></footer>
+</section>
+<div id="playpad" hidden>
+  <div id="look"></div>
+  <div id="stick"><i></i></div>
+  <div id="actions"><button data-act="hint">Hint</button><button data-act="journal">Journal</button><button data-act="pause">Pause</button></div>
+  <div id="tools"><button data-act="crouch">Crouch</button><button data-act="light">Light</button><button data-act="use">Use</button></div>
+</div>
+<button id="expand" title="Toggle fullscreen" aria-label="Toggle fullscreen" hidden><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 7V2h5m4 0h5v5m0 4v5h-5M7 16H2v-5"/></svg></button>
+</body></html>
