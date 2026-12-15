@@ -136,17 +136,16 @@ func initialize(grounds,camera):
             entry_mat.set_shader_parameter('kind',5)
         if obj.name=='Teddy':bear=obj
     assert(leaf and bear and panes.size()==6)
-    flashlight.light_color=Color('f2f6ff')
+    flashlight.light_color=Color('fff9ef')
     flashlight.spot_range=16.
-    flashlight.spot_angle=42.
-    flashlight.spot_angle_attenuation=.611
+    flashlight.spot_angle_attenuation=.75
     flashlight.light_energy=9.4
-    flashlight.spot_attenuation=1.14
+    flashlight.spot_attenuation=1.06
     flashlight.shadow_enabled=true
     flashlight.shadow_bias=.036
-    flashlight.shadow_normal_bias=.66
+    flashlight.shadow_normal_bias=.38
     flashlight.shadow_blur=1.48
-    flashlight.light_specular=.22
+    flashlight.light_specular=.32
     add_child(flashlight)
     flashlight.hide()
     mirror=SubViewport.new()
@@ -234,6 +233,30 @@ func animate(dt,player):
     nodes.chair0.position.z=spec.objects.chair0[2]+chair_offset()
     nodes.chair0.rotation.y=.44*chair_move
 
+# Size the reflector at the normal walking lens. Focus magnifies the lit scene.
+const WALK_HALF_FOV=30.5
+const PORTRAIT_SPILL=1.0
+const LANDSCAPE_SPILL=1.19
+var beam_slope=0.
+
+func aim_flashlight():
+    var size=av.get_viewport().get_visible_rect().size
+    var aspect=clampf(size.x/maxf(size.y,1.),.20,1.)
+    var coverage=lerpf(PORTRAIT_SPILL,LANDSCAPE_SPILL,smoothstep(.55,1.,aspect))
+    var slope=tan(deg_to_rad(WALK_HALF_FOV))*aspect*coverage
+    if not is_equal_approx(slope,beam_slope):
+        beam_slope=slope
+        flashlight.spot_angle=rad_to_deg(atan(slope))
+    var offset=Vector3(.071,-.076,.015)
+    flashlight.global_transform=av.global_transform.translated_local(offset)
+    # Converge on the sightline at 2.4 m, keeping natural parallax up close.
+    flashlight.rotate_object_local(Vector3.RIGHT,atan(-offset.y/2.4)+.009*sin(clock*1.7))
+    flashlight.rotate_object_local(Vector3.UP,atan(offset.x/2.4)+.009*cos(clock*1.22))
+    var source=flashlight.global_position
+    var axis=-flashlight.global_basis.z
+    RenderingServer.global_shader_parameter_set('torch_source',Vector4(source.x,source.y,source.z,flashlight.light_energy if flashlight.visible else 0.))
+    RenderingServer.global_shader_parameter_set('torch_axis',Vector4(axis.x,axis.y,axis.z,1./(slope*slope)))
+
 func view(force=false):
     var p=av.global_position
     var inside=on_floor(p)
@@ -247,9 +270,7 @@ func view(force=false):
     dust.visible=inside and torch and flicker<=0
     dust.position=p-av.basis.z*1.36
     flashlight.visible=torch and (flicker<=0 or sin(clock*51.)>-.53)
-    flashlight.global_transform=av.global_transform.translated_local(Vector3(.094,-.088,.015))
-    flashlight.rotate_object_local(Vector3.RIGHT,.012*sin(clock*1.7))
-    flashlight.rotate_object_local(Vector3.UP,.012*cos(clock*1.22))
+    aim_flashlight()
     update_optics(p)
     var plane=Vector3(-5.365,4.088,-5.047)
     var dz=p.z-plane.z
@@ -287,7 +308,6 @@ func update_optics(p):
     if torch or torch_previous:
         for item in torch_outside:
             item.set_shader_parameter('beam',1. if flashlight.visible and not indoor else 0.)
-            item.set_shader_parameter('torch_dir',-av.global_basis.z)
     torch_previous=torch
 var torch_previous=false
 # Opaque cores are inset so a grazing view cannot clip a sash or the moving door.

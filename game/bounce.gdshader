@@ -1,5 +1,7 @@
 shader_type spatial;
 render_mode cull_disabled,ambient_light_disabled,specular_schlick_ggx;
+#include "res://flashlight.gdshaderinc"
+#include "res://color.gdshaderinc"
 uniform sampler2D paint : source_color, filter_linear_mipmap_anisotropic, repeat_enable, hint_default_white;
 uniform sampler2D slope : hint_normal, filter_linear_mipmap_anisotropic, repeat_enable;
 uniform sampler2D arm : filter_linear_mipmap_anisotropic, repeat_enable, hint_default_white;
@@ -43,7 +45,9 @@ void vertex(){
     world_pos=(MODEL_MATRIX*vec4(VERTEX,1.)).xyz;
 }
 void fragment(){
-    vec3 col=texture(paint,UV).rgb*pow(max(vec3(.01),tint),vec3(1.8));
+    vec3 paint_color=texture(paint,UV).rgb;
+    if(OUTPUT_IS_SRGB)paint_color=linear_color(paint_color);
+    vec3 col=paint_color*pow(max(vec3(.01),tint),vec3(1.8));
     vec3 orm=texture(arm,UV).rgb;
     float ao=mix(.38,1.,orm.r);
     vec3 grain=texture(slope,UV).rgb;
@@ -151,9 +155,17 @@ void fragment(){
         base=mix(base,vec3(.002,.003,.0035)+vec3(.023,.021,.018)*grime,in_glass);
     }
     if(furnishing){
-        float chipped=smoothstep(.574,.722,veins.r*.47+detail.g*.21+streak.r*.58+.14*film);
-        base=mix(base*vec3(.682,.703,.647),vec3(.061,.043,.024)*(.36+detail.b),chipped*.91);
-        base*=1.-smoothstep(.49,.74,detail.g+.21*rough)*.42;
+        // The original varnish has its own grain, nicks and joints. Vary wear
+        // with those features instead of painting a second pattern over them.
+        float wear=smoothstep(.55,.80,veins.r*.43+detail.g*.30+streak.r*.26+.18*film);
+        float relief=clamp(length(grain.xy-.5)*3.4+.30*(1.-ao),0.,1.);
+        float faded=wear*(.18+.62*relief);
+        float stain_density=dot(col,vec3(.213,.715,.072));
+        float dark_wood=1.-smoothstep(.015,.065,stain_density);
+        base*=mix(vec3(.81,.83,.78),vec3(1.13,1.18,1.21),dark_wood);
+        vec3 exposed=mix(base,vec3(.079,.052,.028)*(.41+.86*detail.b),.57);
+        base=mix(base,exposed,faded);
+        base*=1.-smoothstep(.49,.74,detail.g+.21*rough)*.21;
     }
     if(inner_door){
         float scab=smoothstep(.36,.666,.439*streak.r+.31*veins.r+.29*detail.b+.21*rise);
@@ -162,9 +174,9 @@ void fragment(){
     // Keep the same exposure as the hand nears a receiver.
     float distance_to_eye=length(CAMERA_POSITION_WORLD-world_pos);
     float response=.036+.964*smoothstep(.10,1.395,distance_to_eye);
-    ALBEDO=base*response;
+    ALBEDO=base*response*mix(.74,1.,cavity);
     NORMAL_MAP=grain;
-    NORMAL_MAP_DEPTH=.72;
+    NORMAL_MAP_DEPTH=.78;
     METALLIC=polished?.41:0.;
     ROUGHNESS=polished?.36:(mapped?clamp(orm.g,.26,.97):.83);
     ROUGHNESS=mix(ROUGHNESS,.53,.43*pool*cover);
@@ -181,14 +193,15 @@ void fragment(){
     float strength=polished?1.3:(flooring?.63:(joinery?.42:.144));
     vec3 highlight=skyshine*min(.14,lit.b*4.);
     radiance+=highlight*energy*strength*(.08+fresnel)*(.55+.64*flake.g)*cavity;
-    radiance*=.54+.46*cavity;
-    radiance+=vec3(.0008,.00162,.00269)*cavity*smoothstep(.015,.12,dot(base,vec3(1.)));
+    radiance*=.73+.64*cavity;
+    radiance+=vec3(.00116,.00215,.00312)*(.18+.82*cavity)*smoothstep(.003,.085,dot(base,vec3(1.)));
     radiance+=.013*lit*pow(1.-facing,3.)*(1.-ROUGHNESS);
     if(kind==3){
         vec2 q=vec2(1.-UV.x,UV.y);
         vec3 mirror=texture(reflection,q).rgb;
+        if(OUTPUT_IS_SRGB)mirror=linear_color(mirror);
         float dust=noise(floor(UV*500.));
-        radiance=mirror*vec3(.68,.81,.76)*(.73+.27*dust)+vec3(.0006,.0009,.0013)*dust;
+        radiance=mirror*vec3(.61,.76,.75)*(.73+.27*dust)+vec3(.0006,.0009,.0013)*dust;
         vec2 d=min(UV,vec2(1.)-UV);
         float edge_loss=1.-smoothstep(.008,.131,min(d.x,d.y)+.152*(veins.r-.43)+.083*(detail.b-.5));
         float pit=smoothstep(.68,.81,.5*detail.r+.45*veins.g+.19*veins.r);
@@ -196,23 +209,43 @@ void fragment(){
         radiance*=1.-.93*lost;
         ALBEDO=response*(vec3(.056,.035,.017)*lost*(.43+.76*detail.r)+vec3(.018,.019,.016)*(.56*film+.38*streak.r));
         float scratch=texture(marks,UV).b;
-        ALBEDO+=vec3(.27,.238,.184)*scratch*response;
+        ALBEDO=ALBEDO*.59+vec3(.22,.206,.17)*scratch*response;
         radiance*=1.-.84*scratch;
         SPECULAR=.027;
     }
     if(kind==4){radiance=vec3(.0002,.0003,.0004);ALBEDO*=.04;}
     if(kind==5){
         vec3 stain=texture(paint,vec2(pos.x+pos.z,pos.y)*.76).rgb;
+        if(OUTPUT_IS_SRGB)stain=linear_color(stain);
         float rot=smoothstep(.32,.68,streak.r*.44+veins.r*.39+detail.b*.27+.24*rise);
         ALBEDO=mix(stain*vec3(.32,.46,.41),vec3(.071,.044,.024)*(.24+.85*detail.r),rot*.84)*response*(1.-.75*soot-.18*rise);
         radiance=ALBEDO*vec3(.012,.021,.038);
     }
     if(any(isnan(radiance)) || any(isinf(radiance))){radiance=vec3(.0002,.0003,.0004);}
-    // Compatibility composites these materials directly to a display-referred
-    // framebuffer. Convert low radiance here, before the 8-bit write discards it.
-    if(OUTPUT_IS_SRGB){
-        ALBEDO=pow(max(ALBEDO,vec3(0.)),vec3(.66))*.88;
-        if(kind!=3)radiance=mix(12.92*radiance,1.055*pow(max(radiance,vec3(0.)),vec3(1./2.4))-.055,step(vec3(.0031308),radiance));
+    // The reflected camera sees bit 4 and the player's camera sees bit 8.
+    // The separate item viewer has its own light and sees only bits 1 and 2.
+    bool carried=(CAMERA_VISIBLE_LAYERS & 12u)!=0u && torch_source.w>0.;
+    if(carried){
+        float r2=beam_radius_squared(world_pos);
+        float profile=reflector(r2);
+        // Approximate a small amount of warm diffuse return from nearby surfaces.
+        // Cavity and distance keep it local to the lit part of the room.
+        float room=.103/(1.+.115*distance_to_eye*distance_to_eye);
+        float return_light=room*(.39+.61*exp(-.75*r2))*(.40+.60*cavity);
+        vec3 diffuse=kind==3 ? ALBEDO : base;
+        radiance+=(diffuse+vec3(.018,.018,.017))*vec3(1.,.906,.787)*return_light;
+        ALBEDO*=profile;
+        // The additive target is LDR. Compress bright, close receivers before
+        // the spotlight can saturate a pale note, enamel or a window reveal.
+        float closest=max(.2,length(world_pos-torch_source.xyz));
+        float drive=max(max(ALBEDO.r,ALBEDO.g),ALBEDO.b)*torch_source.w/closest;
+        ALBEDO/=1.+.73*max(0.,drive-.30);
+        SPECULAR*=sqrt(profile);
     }
-    EMISSION=radiance;
+    if(OUTPUT_IS_SRGB){
+        ALBEDO=display_color(ALBEDO);
+        EMISSION=display_output(display_color(radiance));
+    }else{
+        EMISSION=radiance;
+    }
 }

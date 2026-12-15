@@ -1,5 +1,7 @@
 shader_type spatial;
 render_mode ambient_light_disabled,cull_disabled,depth_draw_opaque,fog_disabled;
+#include "res://flashlight.gdshaderinc"
+#include "res://color.gdshaderinc"
 // Radiance in the artist's display space. The light field has one rigid camera per capture.
 uniform sampler2DArray radiance : filter_linear_mipmap, repeat_disable;
 uniform sampler2DArray distance_atlas : filter_nearest, repeat_disable;
@@ -28,7 +30,7 @@ varying vec3 wn;
 varying vec3 tint;
 varying flat int surface;
 vec3 linear_rgb(vec3 c){
-    if(OUTPUT_IS_SRGB){return c;}
+    if(OUTPUT_IS_SRGB){return display_output(c);}
     return mix(c/12.92, pow(max((c+0.055)/1.055,vec3(.000001)),vec3(2.4)),step(vec3(.04045),c));
 }
 void vertex(){
@@ -185,4 +187,10 @@ void fragment(){
     ALBEDO=clamp(pow(lambert,vec3(1.37))*1.32,.009,.57)*response;
     ROUGHNESS=(type==1 || surface==8 || surface==7)?.39:.8;
     SPECULAR=((type==1 || surface==8 || surface==7)?.36:.18)*response;
+    if(torch_source.w>0.){
+        float profile=reflector(beam_radius_squared(world));
+        ALBEDO*=profile;
+        if(OUTPUT_IS_SRGB)ALBEDO=display_color(ALBEDO);
+        SPECULAR*=sqrt(profile);
+    }
 }

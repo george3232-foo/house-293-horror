@@ -1,5 +1,7 @@
 shader_type spatial;
 render_mode unshaded, cull_disabled, fog_disabled;
+#include "res://flashlight.gdshaderinc"
+#include "res://color.gdshaderinc"
 uniform int type;
 uniform float gain=1.;
 uniform float wind=1.;
@@ -17,13 +19,12 @@ uniform ivec2 selected;
 uniform sampler2DArray near_light : filter_linear_mipmap,repeat_disable;
 uniform sampler2DArray near_depth : filter_nearest,repeat_disable;
 uniform float beam=0.;
-uniform vec3 torch_dir;
 
 varying vec3 wpos;
 varying vec3 leaf_colour;
 varying float vein;
 vec3 linear_rgb(vec3 c){
-    if(OUTPUT_IS_SRGB){return c;}
+    if(OUTPUT_IS_SRGB){return display_output(c);}
     return mix(c/12.92,pow((c+0.055)/1.055,vec3(2.4)),step(vec3(.04045),c));
 }
 void vertex(){
@@ -101,9 +102,12 @@ void fragment(){
     vec3 night=mix(c,vec3(luma),.22)*vec3(.418,.555,.696);
     // The mobile path evaluates the flashlight on the leaves with a local falloff.
     if(beam>0.){
-        float f=smoothstep(.774,.997,dot(-look,torch_dir));
+        float r2=beam_radius_squared(wpos);
+        float f=reflector(r2);
         float diffuse=clamp(.16+luma*2.18,.13,.71);
-        night+=f*beam*diffuse*mix(vec3(.554,.623,.515),c*2.,.43)*3.44/(1.+.46*range*range);
+        vec3 flash=diffuse*mix(vec3(.49,.51,.38),c*1.67,.61);
+        float fade=1.-smoothstep(8.,16.,range);
+        night=display_color(linear_color(night)+flash*(f*beam*fade*1.28/(1.+.65*range*range)));
     }
     if(any(isnan(night)) || any(isinf(night)))night=vec3(.024,.046,.039);
     ALBEDO=linear_rgb(clamp(night,vec3(.001),vec3(.92)));

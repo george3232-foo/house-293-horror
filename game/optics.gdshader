@@ -1,5 +1,6 @@
 shader_type spatial;
 render_mode unshaded, fog_disabled, depth_draw_never, depth_test_disabled, cull_disabled, shadows_disabled;
+#include "res://color.gdshaderinc"
 uniform sampler2D frame : hint_screen_texture, filter_linear_mipmap, repeat_disable;
 uniform sampler2D depth_buffer : hint_depth_texture, filter_nearest, repeat_disable;
 uniform float interior=0.;
@@ -34,20 +35,27 @@ void fragment(){
             obstruction+=(shade_a+shade_b)*smoothstep(.0008,.018,a+b);
             divot+=clamp((a+b)*3.,-.05,.05)*(1.-smoothstep(.024,.174,max(abs(a),abs(b))));
         }
-        col*=1.-interior*clamp(obstruction*.076+divot*.37,0.,.59);
+        col*=1.-interior*clamp(obstruction*.035+divot*.18,0.,.32);
     }
-    float contrast=dot(col,vec3(.23,.68,.09));
-    col+=clamp(col-blur,-.15*col,.24*col)*(.09+.25*travel);
-    col+=interior*(.19*max(vec3(0),soft-.05)+.113*max(vec3(0),spread-.16));
-    col=mix(col,vec3(contrast),.16*interior);
-    col=col/(vec3(1.)+.48*max(col-.14,vec3(0.)));
+    // Lens response in linear light. Preserve the shape of the moonlit room
+    // below the shoulder and retain local contrast in the hotspot.
+    vec3 c=linear_color(col);
+    vec3 local=linear_color(blur);
+    vec3 halo=linear_color(spread);
+    vec3 veil=linear_color(soft);
+    c+=clamp(c-local,-.28*c,.32*c)*(.045+.04*travel);
+    c+=interior*(.084*max(vec3(0.),halo-.040)+.094*max(vec3(0.),veil-.015));
+    float luma=dot(c,vec3(.2126,.7152,.0722));
+    c=mix(c,vec3(luma),.123*interior);
+    // Recover detail from low light without washing out direct reflections.
+    c*=1.+interior*(.31+1.12/(1.+11.*luma));
+    // Gentle highlight compression. Keep warm and cool detail in the whites.
+    vec3 excess=max(c-.31,vec3(0.));
+    c=min(c,vec3(.31))+excess/(1.+1.18*excess);
     vec2 off=(uv-.5)*vec2(1.14,1.);
-    col*=1.-travel*.28*smoothstep(.045,.64,dot(off,off));
+    c*=1.-travel*.32*smoothstep(.06,.64,dot(off,off));
+    col=display_color(c);
     float grain=fract(52.982*fract(dot(FRAGCOORD.xy+fract(TIME)*3.71,vec2(.06711056,.00583715))));
-    col+=(grain-.5)*.017*sqrt(max(vec3(.0002),col))*interior;
-    if(OUTPUT_IS_SRGB){
-        col=max(col,vec3(0.));
-        col=mix(col,pow(col,vec3(.776)),interior);
-    }
-    ALBEDO=max(col,vec3(.0));
+    col+=(grain-.5)*(.003+.011*sqrt(max(.0,luma)))*interior;
+    ALBEDO=display_output(col);
 }

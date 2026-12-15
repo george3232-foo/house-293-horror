@@ -14,6 +14,7 @@ func _ready():
     render_target_update_mode=SubViewport.UPDATE_DISABLED
     msaa_3d=Viewport.MSAA_2X
     add_child(pivot);add_child(eye);eye.current=true;eye.fov=31.;eye.position.z=2.
+    eye.cull_mask=3
     var beam=SpotLight3D.new()
     add_child(beam)
     beam.position=Vector3(-.29,.39,1.34)
