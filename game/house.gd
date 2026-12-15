@@ -1,5 +1,6 @@
 extends Node3D
 const shader=preload('res://bounce.gdshader')
+const Almirah=preload('res://almirah.gd')
 var data='/estate/' if OS.has_feature('web') else 'res://data/'
 var spec:Dictionary
 var nodes={}
@@ -93,6 +94,8 @@ func initialize(grounds,camera):
         arrays[Mesh.ARRAY_COLOR]=f.get_buffer(n*16).to_color_array()
         arrays[Mesh.ARRAY_CUSTOM0]=f.get_buffer(n*16).to_float32_array()
         arrays[Mesh.ARRAY_INDEX]=f.get_buffer(tri*12).to_int32_array()
+        if row[1].begins_with('ph_vintage_cabinet_01_'):
+            arrays=Almirah.fit(arrays,mat,spec.blocks)
         var m=ArrayMesh.new()
         m.add_surface_from_arrays(Mesh.PRIMITIVE_TRIANGLES,arrays,[],{},Mesh.ARRAY_CUSTOM_RGBA_FLOAT << Mesh.ARRAY_FORMAT_CUSTOM0_SHIFT)
         if spec.objects.has(key) and nodes[key].position!=Vector3.ZERO:

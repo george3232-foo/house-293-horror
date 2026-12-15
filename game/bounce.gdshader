@@ -15,6 +15,7 @@ uniform bool evidence;
 uniform bool relic;
 uniform bool touched;
 uniform bool furnishing;
+uniform bool almirah;
 uniform bool inner_door;
 uniform sampler2D marks : filter_linear_mipmap, repeat_disable;
 uniform bool joinery;
@@ -154,7 +155,7 @@ void fragment(){
         float grime=clamp(.41+.33*rough+.28*detail.g+.13*veins.r-.95*cleared,0.,1.);
         base=mix(base,vec3(.002,.003,.0035)+vec3(.023,.021,.018)*grime,in_glass);
     }
-    if(furnishing){
+    if(furnishing && !almirah){
         // The original varnish has its own grain, nicks and joints. Vary wear
         // with those features instead of painting a second pattern over them.
         float wear=smoothstep(.55,.80,veins.r*.43+detail.g*.30+streak.r*.26+.18*film);
@@ -166,6 +167,47 @@ void fragment(){
         vec3 exposed=mix(base,vec3(.079,.052,.028)*(.41+.86*detail.b),.57);
         base=mix(base,exposed,faded);
         base*=1.-smoothstep(.49,.74,detail.g+.21*rough)*.21;
+    }
+    if(almirah){
+        // Veneer dries out on the raised mouldings. Along the window side
+        // damp tracks down through the failed lacquer to the plinth.
+        float window_side=smoothstep(-.24,.68,-pos.z-2.055);
+        float foot=1.-smoothstep(.09,.65,y-.21*(veins.b-.45));
+        float beading=clamp(3.7*length(grain.xy-.5)+.52*(1.-ao),0.,1.);
+        vec2 face=vec2(-pos.z+.43*pos.x,y);
+        vec3 fibres=texture(erosion,face*vec2(14.3,1.08)).rgb;
+        vec3 chips=texture(erosion,planar*vec2(4.12,3.15)+.314).rgb;
+        float rain=.62*window_side+.54*foot+.12*film-.15*up;
+        float track=.32*streak.r+.25*fibres.r+.23*veins.b+.20*rub.r;
+        float saturation=smoothstep(.37,.81,track+.27*rain+.14*(veins.r-.5));
+        float decay=.42*veins.r+.27*detail.b+.21*chips.g+.13*fibres.r;
+        float sheltered=1.-smoothstep(-9.5,-9.27,pos.x);
+        float lift=decay+.139*rain+.18*beading+.079*saturation-.083*sheltered;
+        float peel=smoothstep(.697,.765,lift);
+        float fray=smoothstep(.637,.69,lift)*(1.-peel);
+        float fleck=smoothstep(.51,.89,chips.b+.27*(fibres.g-.45));
+        float grain_light=clamp(.42+.61*fibres.b+.33*chips.r+.24*(ao-.65),.22,1.32);
+        vec3 dry_wood=vec3(.145,.094,.058)*grain_light;
+        vec3 wet_wood=vec3(.058,.051,.037)*grain_light;
+        vec3 exposed=mix(dry_wood,wet_wood,saturation*.82);
+        vec3 varnish=mix(col*vec3(.92,1.,1.05),vec3(.053,.041,.029)*grain_light,.28+.4*saturation);
+        varnish*=1.-.54*saturation-.23*fleck;
+        varnish=mix(varnish,vec3(.168,.123,.073)*grain_light,.53*fray*fleck);
+        vec3 stripped=mix(varnish,exposed,peel);
+        float rot=smoothstep(.53,.79,.47*veins.g+.33*detail.g+.31*chips.r+.27*rain);
+        stripped*=mix(vec3(1.),vec3(.092,.139,.088),rot*.87);
+        float split=smoothstep(.82,.935,fibres.r+.14*streak.g)*smoothstep(.44,.69,track);
+        stripped*=1.-.68*split;
+        float runoff=smoothstep(.475,.685,.51*streak.g+.29*streak.b+.23*fibres.r);
+        stripped*=1.-.46*runoff*is_wall*(.46+.54*saturation);
+        float metal=smoothstep(.4,.76,orm.b);
+        vec3 oxide=mix(vec3(.086,.039,.016),vec3(.022,.068,.048),smoothstep(.41,.7,detail.r+.14*rain));
+        vec3 brass=mix(col*.38,oxide,.57+.43*smoothstep(.25,.69,chips.r+.21*saturation));
+        base=mix(stripped,brass,metal)*ao*(.51+.49*cavity);
+        float dust=up*clamp(.26+.31*fleck+.42*veins.b+.26*(1.-cavity)-.32*rot,0.,.89);
+        base=mix(base,powder*vec3(.76,.76,.74)*ao,dust);
+        grain.xy+=vec2(chips.g-.5,fibres.r-.5)*(.034+.125*fray+.055*peel);
+        settled=max(settled,.31+.32*peel+.31*dust+.16*rot);
     }
     if(inner_door){
         float scab=smoothstep(.36,.666,.439*streak.r+.31*veins.r+.29*detail.b+.21*rise);

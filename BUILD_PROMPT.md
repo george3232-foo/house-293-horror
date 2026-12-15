@@ -1,3 +1,46 @@
+# House 293 · The almirah by the west window
+
+## Intent
+
+From the dining doorway, the tall curved cupboard should look as if it has spent decades in the abandoned house. Retain the arch, carved panels and walnut grain. Let the player see through a failed upper light, past an open lower door, and down to the wreckage on the ledge and floor. Use a local failure pattern instead of ageing the whole room again.
+
+## Survey of the browser build at 169c3b1
+
+- The phone image is 713 × 1568 with a 713 × 1393 game area. Fitting the crown, two ends of the ledge, foot and brass pulls at a 61° vertical field gives eye (−4.93, 1.60, −1.841), yaw 1.5085 and pitch −0.142 radians. This pose is a reconstruction. Compare the screenshot and an unmodified frame from the same checkpoint.
+- The existing Poly Haven vintage_cabinet_01 asset has a body, seven door nodes and three glass primitives. The 34 pane vertices have no diffuse map. The generic interior shader gives the panes its opaque white fallback. Each door has its own pivot and its hardware is part of the mesh.
+- The carcase is 1.454 m wide, 2.043 m high and 0.521 m deep at (−9.264, 0, −2.055). In front view its right end is near the wall opening at negative Z. Positive local depth points into the room. Local +X is world −Z. The wood and shelf batches contain 35,426 and 5,270 vertices. Their positions agree with the transformed art model to within a micrometre.
+- The ledge is 0.833 m high. The upper shelves are near 1.249, 1.459, 1.660 and 1.827 m. The lower shelves are near 0.094, 0.337 and 0.580 m. Measure actual support at the position of each fragment before placing it. Adjacent objects are a table and books on the left and a console on the right.
+- The target is Godot 4.7.2, single-thread WebGL 2, with a single 16 m torch, the portrait reflector and 24-bit shadow map. Keep the work local to this prop and reuse the existing scene bundles. Avoid a new screen pass or light. The previous game package is 3,903,712 compressed bytes.
+
+## Construction
+
+1. Separate structural and cosmetic damage. A failed lower hinge leaves a door sagging outward. Open an upper frame on its hinge and expose shelves with broken glass and loose wood. Keep the body seated on its original floor and ensure the projecting doors have collision.
+2. Replace the bright white panels with irregular glass remnants around real holes. Retain some aged reflective glass, chipped edges, fine branching cracks and collected dirt. Give the remaining frame and shelves actual depth and torch shadows. Show evidence of the failure on surfaces below.
+3. Concentrate damp and greyed finish toward the window and plinth. Break the lacquer irregularly along mouldings and edges. Expose raw fibres, leave dark intact wood under the cornice, gather dust on upward faces and oxidize the surviving hardware. Check the material with the torch off and from oblique angles.
+4. Use deterministic geometry and the existing mapped surfaces. Maintain the browser checkpoint format and the routes past the study, TV and photograph. Keep the lighting and independent master scenes intact.
+
+## Checks
+
+- Verify transformed doors, height above the floor and attachment to the hinge side. Measure fragment support, check nearby collision and inspect the prop head on and close to both ends.
+- Export, verify the package and inspect WebGL console messages. Compare portrait, landscape and close detail captures. Check the torch off and on, player movement, collision and the browser story replay through three endings.
+- Verify the master checksums and publish to the existing Pages site. Reopen the live game in a fresh browser profile and check the almirah from the fitted viewpoint. Record phone-sized browser testing separately from physical device testing.
+
+## Almirah results
+
+The right glazed frame stands open at 58°. The lower left door hangs from its upper hinge, 60° open with a 21° tilt and a 2.7° lean. Both doors stay in those poses. The window side and the base have lost the most finish. The original grain, carved mouldings and hardware are still visible. Glass remnants, loose trim, fragments and cobwebs replace the white panes in a single mesh. The renderer draws it immediately after the lens effect, using the existing depth buffer.
+
+| Check | Measurement |
+| --- | --- |
+| Cabinet base | 88 samples within 0.001 mm of the floor |
+| Hinge geometry | 121 sampled poses per door. The factory parts overlap at the closed recesses during the first part of each sweep. The two fixed poses clear the surrounding wood outside the hinge contact. |
+| Glass and trim on boards and parquet | 452 support samples across five heights, maximum gap 0.080 mm |
+| Walking | Both projecting doors stop the player 197 mm from their collision boxes. The route from the doorway past the photograph, study and TV passed. |
+| Fitted view at 713 × 1393 | In the 50 × 110 pixel centre pane sample, mean RGB fell from 203.2 to 45.8 on a 0–255 scale under the torch. |
+| Browser | Chromium loaded the checkpoint, toggled the torch, changed orientation and opened the journal and pause menu. Seven simulated phone sizes filled the canvas. The 1280 × 720 story replay passed 175 checks at 83 poses and reached all three endings. |
+| Package | Revision `f10bcd164bf0`, 3,914,746 compressed bytes, an increase of 11,034 bytes. All 47 original scene bundles are reused. |
+
+---
+
 # House 293 · Browser lighting revision
 
 ## Acceptance
