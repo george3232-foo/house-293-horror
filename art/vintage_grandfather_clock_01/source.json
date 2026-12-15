@@ -1,0 +1,27 @@
+{
+  "textures/vintage_grandfather_clock_01_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_nor_gl_1k.jpg",
+    "md5": "59d8c7699450fe8fb995defdda657911",
+    "size": 639744
+  },
+  "textures/vintage_grandfather_clock_01_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_diff_1k.jpg",
+    "md5": "8cbc3cc8f787da9ab3f251ee2be1ad25",
+    "size": 628931
+  },
+  "textures/vintage_grandfather_clock_01_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_arm_1k.jpg",
+    "md5": "3ec5c1e3facd0cdad5fb8879eabd26b3",
+    "size": 748415
+  },
+  "vintage_grandfather_clock_01.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_grandfather_clock_01/vintage_grandfather_clock_01.bin",
+    "md5": "4f5932b271405233d3b7ce175d0030e1",
+    "size": 337224
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.gltf",
+    "md5": "4d2f771bb5d436d90a51a3898fca91d7",
+    "size": 7868
+  }
+}

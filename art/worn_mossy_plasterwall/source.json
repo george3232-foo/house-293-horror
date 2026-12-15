@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_mossy_plasterwall/worn_mossy_plasterwall_diff_1k.jpg",
+    "md5": "f396a70667b8b383a7ebc207a6344481",
+    "size": 964249
+  },
+  "nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_mossy_plasterwall/worn_mossy_plasterwall_nor_gl_1k.jpg",
+    "md5": "d9c20e0db2c6ef279e4afb3010d8d999",
+    "size": 870753
+  },
+  "arm.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_mossy_plasterwall/worn_mossy_plasterwall_arm_1k.jpg",
+    "md5": "bd06801ec064754bbb5d7db0bcc46b3e",
+    "size": 719996
+  }
+}

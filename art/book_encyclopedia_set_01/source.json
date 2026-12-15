@@ -1,0 +1,42 @@
+{
+  "textures/book_encyclopedia_set_01_cover_diff_1k.jpg": {
+    "size": 126794,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_diff_1k.jpg",
+    "md5": "00a10b1b5a28efa4670d68a089a64ef3"
+  },
+  "book_encyclopedia_set_01.bin": {
+    "size": 2547932,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/book_encyclopedia_set_01/book_encyclopedia_set_01.bin",
+    "md5": "ac617be6503e537c5d1a16a94313e866"
+  },
+  "textures/book_encyclopedia_set_01_paper_nor_gl_1k.jpg": {
+    "size": 193390,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_nor_gl_1k.jpg",
+    "md5": "816a51a0b6520cf5e08751089722fc46"
+  },
+  "textures/book_encyclopedia_set_01_cover_arm_1k.jpg": {
+    "size": 189997,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_arm_1k.jpg",
+    "md5": "0e5788b0ee9ce810823356e187c31a8c"
+  },
+  "textures/book_encyclopedia_set_01_cover_nor_gl_1k.jpg": {
+    "size": 19941,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_cover_nor_gl_1k.jpg",
+    "md5": "488fa9696ad4f1773a2d81f3af7b6c76"
+  },
+  "textures/book_encyclopedia_set_01_paper_diff_1k.jpg": {
+    "size": 115297,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_diff_1k.jpg",
+    "md5": "7798b8e38721a4fc1ed45319ecc81b67"
+  },
+  "textures/book_encyclopedia_set_01_paper_roughness_1k.jpg": {
+    "size": 12684,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_paper_roughness_1k.jpg",
+    "md5": "b8e5b8431b0c53b20d83ec0bcff51747"
+  },
+  "model.gltf": {
+    "size": 55011,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/book_encyclopedia_set_01/book_encyclopedia_set_01_1k.gltf",
+    "md5": "d0a77d421a6ea2c9d82bcaaa64e8479b"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "textures/standing_picture_frame_01_artwork_rough_1k.jpg": {
+    "size": 12684,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_rough_1k.jpg",
+    "md5": "b8e5b8431b0c53b20d83ec0bcff51747"
+  },
+  "textures/standing_picture_frame_01_nor_gl_1k.jpg": {
+    "size": 36570,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_nor_gl_1k.jpg",
+    "md5": "d5e15327a5729ffd12079b047a6d9aeb"
+  },
+  "standing_picture_frame_01.bin": {
+    "size": 55424,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/standing_picture_frame_01/standing_picture_frame_01.bin",
+    "md5": "330583102237422c33ef765c4f841e45"
+  },
+  "textures/standing_picture_frame_01_artwork_diff_1k.jpg": {
+    "size": 116687,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_diff_1k.jpg",
+    "md5": "361854894b0f28fe681b53d350d2e808"
+  },
+  "textures/standing_picture_frame_01_arm_1k.jpg": {
+    "size": 107611,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_arm_1k.jpg",
+    "md5": "c355702b7712e808b3a82868205a77bb"
+  },
+  "textures/standing_picture_frame_01_diff_1k.jpg": {
+    "size": 94436,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_diff_1k.jpg",
+    "md5": "6932ac7b367f2580224bbcf8c9a4dc4b"
+  },
+  "textures/standing_picture_frame_01_artwork_nor_gl_1k.jpg": {
+    "size": 17077,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/standing_picture_frame_01/standing_picture_frame_01_artwork_nor_gl_1k.jpg",
+    "md5": "b487da64181c500852ee514b8ae5e4a3"
+  },
+  "model.gltf": {
+    "size": 6936,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/standing_picture_frame_01/standing_picture_frame_01_1k.gltf",
+    "md5": "c2a8d1f0a22e5678c531a1d07ed7841c"
+  }
+}

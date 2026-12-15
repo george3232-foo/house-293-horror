@@ -1,0 +1,27 @@
+{
+  "textures/ornate_mirror_01_arm_1k.jpg": {
+    "size": 126947,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ornate_mirror_01/ornate_mirror_01_arm_1k.jpg",
+    "md5": "0e7d993bec7cc5913bf73f51821b09ad"
+  },
+  "ornate_mirror_01.bin": {
+    "size": 372772,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/ornate_mirror_01/ornate_mirror_01.bin",
+    "md5": "0be4cf0dda17d51c4a279ce4912b1b3f"
+  },
+  "textures/ornate_mirror_01_diff_1k.jpg": {
+    "size": 115752,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ornate_mirror_01/ornate_mirror_01_diff_1k.jpg",
+    "md5": "d2103c8f1e72c86d7911a06da6161cd1"
+  },
+  "textures/ornate_mirror_01_nor_gl_1k.jpg": {
+    "size": 59073,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ornate_mirror_01/ornate_mirror_01_nor_gl_1k.jpg",
+    "md5": "bea34985dd1cc0d3dd20478df6b1e7b3"
+  },
+  "model.gltf": {
+    "size": 2697,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ornate_mirror_01/ornate_mirror_01_1k.gltf",
+    "md5": "834501c79f6045083367606fd8f30c9f"
+  }
+}

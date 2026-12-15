@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 761543,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_diff_1k.jpg",
+    "md5": "8c71f701f70fef34b87fb7c8742ad0a5"
+  },
+  "nor_gl.jpg": {
+    "size": 747433,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_nor_gl_1k.jpg",
+    "md5": "d8e76d135e94e32bc81eedb3342c7614"
+  },
+  "arm.jpg": {
+    "size": 739348,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table_worn/wood_table_worn_arm_1k.jpg",
+    "md5": "337f3d8c644bfb190f9f30aad0689163"
+  }
+}

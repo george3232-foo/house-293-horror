@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 814172,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_diff_1k.jpg",
+    "md5": "25db62cc09d0350756e60c0127853bbb"
+  },
+  "nor_gl.jpg": {
+    "size": 691701,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_nor_gl_1k.jpg",
+    "md5": "1f8002bef047744e4d27e2f998e6caa2"
+  },
+  "arm.jpg": {
+    "size": 470742,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/decrepit_wallpaper/decrepit_wallpaper_arm_1k.jpg",
+    "md5": "35cff245dfdd5f671745926e0ad1c387"
+  }
+}

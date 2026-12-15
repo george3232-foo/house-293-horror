@@ -1,0 +1,27 @@
+{
+  "textures/vintage_electric_kettle_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_nor_gl_1k.jpg",
+    "md5": "a8d86ddd33e47a4781105f66582e4b7c",
+    "size": 624432
+  },
+  "textures/vintage_electric_kettle_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_diff_1k.jpg",
+    "md5": "758b520b36cd419442d06fa5ea2b4924",
+    "size": 584337
+  },
+  "textures/vintage_electric_kettle_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_electric_kettle/vintage_electric_kettle_arm_1k.jpg",
+    "md5": "3b2f4b53442fa5d3fac05da5c529aeb8",
+    "size": 756927
+  },
+  "vintage_electric_kettle.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_electric_kettle/vintage_electric_kettle.bin",
+    "md5": "3e817b9bd20bad65c016e5464ee03bc3",
+    "size": 416612
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_electric_kettle/vintage_electric_kettle_1k.gltf",
+    "md5": "2b916b831d913ba1785a8b08ab2f0f61",
+    "size": 4801
+  }
+}

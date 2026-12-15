@@ -1,0 +1,27 @@
+{
+  "textures/mantel_clock_01_diff_1k.jpg": {
+    "size": 542895,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_diff_1k.jpg",
+    "md5": "a012d80ace15cc37f75e8679702bb92f"
+  },
+  "textures/mantel_clock_01_arm_1k.jpg": {
+    "size": 700545,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_arm_1k.jpg",
+    "md5": "a52929305a9a0f5cbe6c840f9ee9fc6c"
+  },
+  "textures/mantel_clock_01_nor_gl_1k.jpg": {
+    "size": 536272,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/mantel_clock_01/mantel_clock_01_nor_gl_1k.jpg",
+    "md5": "ebc20f1198b1972c10d71c5960280f97"
+  },
+  "mantel_clock_01.bin": {
+    "size": 641880,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/mantel_clock_01/mantel_clock_01.bin",
+    "md5": "200740e20c08d0c370b608af6a17e9f9"
+  },
+  "model.gltf": {
+    "size": 5628,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/mantel_clock_01/mantel_clock_01_1k.gltf",
+    "md5": "768ccf9a56c73b0ef542c93922fdb5db"
+  }
+}

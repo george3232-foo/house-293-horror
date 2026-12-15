@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_peeling_timber/weathered_peeling_timber_diff_1k.jpg",
+    "md5": "f121813ceb13db1627db54793221dabc",
+    "size": 912734
+  },
+  "nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_peeling_timber/weathered_peeling_timber_nor_gl_1k.jpg",
+    "md5": "18b15e1ef41f4b3c49440d68d42f68af",
+    "size": 708398
+  },
+  "arm.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/weathered_peeling_timber/weathered_peeling_timber_arm_1k.jpg",
+    "md5": "b8085917a9af4b682a4f21471bc90b9e",
+    "size": 709855
+  }
+}

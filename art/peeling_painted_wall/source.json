@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 440121,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/peeling_painted_wall/peeling_painted_wall_diff_1k.jpg",
+    "md5": "333a66d4fd60e0febd593f8e0d2d8978"
+  },
+  "nor_gl.jpg": {
+    "size": 910482,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/peeling_painted_wall/peeling_painted_wall_nor_gl_1k.jpg",
+    "md5": "e2b0b6c1c98a4ec87bb480e237c2cfce"
+  },
+  "arm.jpg": {
+    "size": 783136,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/peeling_painted_wall/peeling_painted_wall_arm_1k.jpg",
+    "md5": "23fde88ccb15792c65eab33295ec7433"
+  }
+}

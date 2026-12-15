@@ -1,0 +1,27 @@
+{
+  "textures/vintage_day_bed_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_nor_gl_1k.jpg",
+    "md5": "273b3d446777942c7df2154465789777",
+    "size": 856688
+  },
+  "textures/vintage_day_bed_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_diff_1k.jpg",
+    "md5": "240104a7390e20898a234297b9030fac",
+    "size": 807128
+  },
+  "textures/vintage_day_bed_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_day_bed/vintage_day_bed_arm_1k.jpg",
+    "md5": "d7278e9bb05a5e612a71ef7b493e0be9",
+    "size": 678880
+  },
+  "vintage_day_bed.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_day_bed/vintage_day_bed.bin",
+    "md5": "845d084810f5361db23508b3903a0d45",
+    "size": 80292
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_day_bed/vintage_day_bed_1k.gltf",
+    "md5": "1e252681b0bfdbe4aff997f52ea95101",
+    "size": 2791
+  }
+}

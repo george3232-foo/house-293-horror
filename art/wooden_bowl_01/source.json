@@ -1,0 +1,27 @@
+{
+  "textures/wooden_bowl_01_diff_1k.jpg": {
+    "size": 450565,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_diff_1k.jpg",
+    "md5": "64626044995a55e0525dbf8ad1388914"
+  },
+  "wooden_bowl_01.bin": {
+    "size": 321052,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_bowl_01/wooden_bowl_01.bin",
+    "md5": "ab8f522a5b859d901de1eed742f275bd"
+  },
+  "textures/wooden_bowl_01_nor_gl_1k.jpg": {
+    "size": 597196,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_nor_gl_1k.jpg",
+    "md5": "ba2691b4cc8cfdbbd8ff5c5ae9bfadbc"
+  },
+  "textures/wooden_bowl_01_arm_1k.jpg": {
+    "size": 451613,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_bowl_01/wooden_bowl_01_arm_1k.jpg",
+    "md5": "3bdbd9a9f73108f6a6b6c9a248aa1eb9"
+  },
+  "model.gltf": {
+    "size": 2811,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_bowl_01/wooden_bowl_01_1k.gltf",
+    "md5": "d4fa6acadbae81c8f66f346381b11582"
+  }
+}

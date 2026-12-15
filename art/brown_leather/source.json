@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 503348,
+    "md5": "080b3bf1372766ff2c7ff121ed07b5e8",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_albedo_1k.jpg"
+  },
+  "nor_gl.jpg": {
+    "size": 863280,
+    "md5": "b63ae0121a415c23d74eed0b07fc6065",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_nor_gl_1k.jpg"
+  },
+  "arm.jpg": {
+    "size": 436931,
+    "md5": "40778465932d0a0816a9fbdab00e2a5d",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_leather/brown_leather_arm_1k.jpg"
+  }
+}

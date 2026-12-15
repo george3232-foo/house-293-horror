@@ -1,0 +1,27 @@
+{
+  "textures/television_02_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/television_02/television_02_nor_gl_1k.jpg",
+    "md5": "f7f3e0ea914c0fa01e3be02fc4146b3e",
+    "size": 292847
+  },
+  "textures/television_02_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/television_02/television_02_diff_1k.jpg",
+    "md5": "a80b482e7aa0b57c93978c11cc0d0a1b",
+    "size": 391490
+  },
+  "textures/television_02_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/television_02/television_02_arm_1k.jpg",
+    "md5": "607a19871471d04b32924fe0138b5423",
+    "size": 471183
+  },
+  "television_02.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/television_02/television_02.bin",
+    "md5": "2d486ed0c0d589cdb4b2acaf65242773",
+    "size": 81668
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/television_02/television_02_1k.gltf",
+    "md5": "7fac593c38eda87404e5fd77a0da6979",
+    "size": 2767
+  }
+}

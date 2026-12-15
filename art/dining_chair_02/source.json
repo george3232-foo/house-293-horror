@@ -1,0 +1,27 @@
+{
+  "dining_chair_02.bin": {
+    "size": 544592,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/dining_chair_02/dining_chair_02.bin",
+    "md5": "b7f8a91c0a5249d02de7885f3b242c4e"
+  },
+  "textures/dining_chair_02_nor_gl_1k.jpg": {
+    "size": 119612,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_chair_02/dining_chair_02_nor_gl_1k.jpg",
+    "md5": "9c0e1003f9c8859a2e5c2c7f92a8f238"
+  },
+  "textures/dining_chair_02_diff_1k.jpg": {
+    "size": 91518,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_chair_02/dining_chair_02_diff_1k.jpg",
+    "md5": "6b7b8e4ac0a3aad9ecdf314a97b0ef75"
+  },
+  "textures/dining_chair_02_arm_1k.jpg": {
+    "size": 162630,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/dining_chair_02/dining_chair_02_arm_1k.jpg",
+    "md5": "2b16c9ddb3ea83d200b02de54a4fdcb8"
+  },
+  "model.gltf": {
+    "size": 2723,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/dining_chair_02/dining_chair_02_1k.gltf",
+    "md5": "5aff75016e0943e84161de89dcc3ceb8"
+  }
+}

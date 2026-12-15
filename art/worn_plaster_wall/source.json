@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_diff_1k.jpg",
+    "md5": "31aab3a5bf3859361cd423e15b9735bc",
+    "size": 750361
+  },
+  "nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_nor_gl_1k.jpg",
+    "md5": "2e1cb2651163105acda653e9c9b9b7b8",
+    "size": 680164
+  },
+  "arm.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/worn_plaster_wall/worn_plaster_wall_arm_1k.jpg",
+    "md5": "c05a77f6150c8f25400ea124a5871179",
+    "size": 404665
+  }
+}

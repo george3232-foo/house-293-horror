@@ -1,0 +1,32 @@
+{
+  "textures/wooden_broom_bristles_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_bristles_diff_1k.jpg",
+    "md5": "463e5bd2311720359f4e5cd19720601c",
+    "size": 388640
+  },
+  "textures/wooden_broom_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_nor_gl_1k.jpg",
+    "md5": "20fee130def21a2365679b78bb4e2cbb",
+    "size": 873442
+  },
+  "textures/wooden_broom_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_diff_1k.jpg",
+    "md5": "ff42e9a9b701b859e232d19474e62618",
+    "size": 759771
+  },
+  "textures/wooden_broom_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_broom/wooden_broom_arm_1k.jpg",
+    "md5": "5877e946e33ec34b2d344bbda0946ac6",
+    "size": 885939
+  },
+  "wooden_broom.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_broom/wooden_broom.bin",
+    "md5": "88cabae1cd73ba54ae7ef0155ed3d3ef",
+    "size": 508940
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_broom/wooden_broom_1k.gltf",
+    "md5": "11da4c522ca1a479ec65b17866f2e7be",
+    "size": 7588
+  }
+}

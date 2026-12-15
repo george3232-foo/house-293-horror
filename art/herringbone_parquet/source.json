@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 829046,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_diff_1k.jpg",
+    "md5": "dae9d3dd6d8a2c2e387da22fd8228265"
+  },
+  "nor_gl.jpg": {
+    "size": 373438,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_nor_gl_1k.jpg",
+    "md5": "c0a64eb61ea44add715c6fe29b958adf"
+  },
+  "arm.jpg": {
+    "size": 554910,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/herringbone_parquet/herringbone_parquet_arm_1k.jpg",
+    "md5": "0c5a18f599282509ae37e2f0bcc4e492"
+  }
+}

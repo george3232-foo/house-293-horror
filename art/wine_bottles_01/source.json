@@ -1,0 +1,72 @@
+{
+  "textures/wine_bottles_01_label_ftero_vinea_02_arm_1k.jpg": {
+    "size": 152387,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_02_arm_1k.jpg",
+    "md5": "45938162f0a40c5336a13020f260833a"
+  },
+  "textures/wine_bottles_01_label_ftero_vinea_01_diff_1k.jpg": {
+    "size": 323568,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_01_diff_1k.jpg",
+    "md5": "030a590777a7d7da9aa4b5b3b4b9014a"
+  },
+  "textures/wine_bottles_01_label_intertwine_01_arm_1k.jpg": {
+    "size": 104730,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_intertwine_01_arm_1k.jpg",
+    "md5": "8fd5a9a2a55346b04fb7131708d32bd5"
+  },
+  "textures/wine_bottles_01_label_clearwater_crystals_01_diff_1k.jpg": {
+    "size": 148172,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_clearwater_crystals_01_diff_1k.jpg",
+    "md5": "3120c575d3b241e49805a5e6b7f0dcf1"
+  },
+  "textures/wine_bottles_01_label_ftero_vinea_01_arm_1k.jpg": {
+    "size": 214807,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_01_arm_1k.jpg",
+    "md5": "1ab2d2ae76354374153f197319087e4b"
+  },
+  "textures/wine_bottles_01_label_clearwater_crystals_01_arm_1k.jpg": {
+    "size": 148023,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_clearwater_crystals_01_arm_1k.jpg",
+    "md5": "961b508053ef1efa61fad81c28938cbb"
+  },
+  "textures/wine_bottles_01_label_ftero_vinea_02_diff_1k.jpg": {
+    "size": 207588,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_ftero_vinea_02_diff_1k.jpg",
+    "md5": "866fdd9058077ebd52f57e9725ccc05e"
+  },
+  "textures/wine_bottles_01_paper_nor_gl_1k.jpg": {
+    "size": 980529,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_paper_nor_gl_1k.jpg",
+    "md5": "4e2db4d9272da914123d244f3f81eb32"
+  },
+  "wine_bottles_01.bin": {
+    "size": 688000,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wine_bottles_01/wine_bottles_01.bin",
+    "md5": "3b85db3b871a0392cfcb49ae501e3293"
+  },
+  "textures/wine_bottles_01_label_intertwine_01_diff_1k.jpg": {
+    "size": 143130,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_label_intertwine_01_diff_1k.jpg",
+    "md5": "a94f8a59cdc95725bfa40efbe10fe22c"
+  },
+  "textures/wine_bottles_01_diff_1k.jpg": {
+    "size": 110230,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_diff_1k.jpg",
+    "md5": "e84ada778c6479c2abdd8087fb8eee19"
+  },
+  "textures/wine_bottles_01_nor_gl_1k.jpg": {
+    "size": 194721,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_nor_gl_1k.jpg",
+    "md5": "dc89329d642d0d11c4d4dd5340608342"
+  },
+  "textures/wine_bottles_01_arm_1k.jpg": {
+    "size": 464325,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wine_bottles_01/wine_bottles_01_arm_1k.jpg",
+    "md5": "8e5cb44e88727fe72ca05e171d93ceb1"
+  },
+  "model.gltf": {
+    "size": 29107,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wine_bottles_01/wine_bottles_01_1k.gltf",
+    "md5": "56ed090c274714cccafefe08f5b9c1a8"
+  }
+}

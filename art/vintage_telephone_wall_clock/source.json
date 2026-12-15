@@ -1,0 +1,27 @@
+{
+  "textures/vintage_telephone_wall_clock_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_telephone_wall_clock/vintage_telephone_wall_clock_nor_gl_1k.jpg",
+    "md5": "47c765cc6ea1db0763bcca52ef9db3a6",
+    "size": 681875
+  },
+  "textures/vintage_telephone_wall_clock_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_telephone_wall_clock/vintage_telephone_wall_clock_diff_1k.jpg",
+    "md5": "115bd86db45e48fb912fa0908c625b31",
+    "size": 528779
+  },
+  "textures/vintage_telephone_wall_clock_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_telephone_wall_clock/vintage_telephone_wall_clock_arm_1k.jpg",
+    "md5": "b2bfa7d8c4264ca647ac7a5ad8eac9ea",
+    "size": 1005702
+  },
+  "vintage_telephone_wall_clock.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/vintage_telephone_wall_clock/vintage_telephone_wall_clock.bin",
+    "md5": "844065aaee983831086ef5b71a37ad18",
+    "size": 504176
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_telephone_wall_clock/vintage_telephone_wall_clock_1k.gltf",
+    "md5": "6753221a46fbfd1bd68b360bd731b2b5",
+    "size": 4883
+  }
+}

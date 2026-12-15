@@ -1,0 +1,27 @@
+{
+  "textures/painted_wooden_shelves_nor_gl_1k.jpg": {
+    "size": 843073,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_shelves/painted_wooden_shelves_nor_gl_1k.jpg",
+    "md5": "2a1f2f0dd9fd556ca8809fd7a133bf3d"
+  },
+  "painted_wooden_shelves.bin": {
+    "size": 20680,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_shelves/painted_wooden_shelves.bin",
+    "md5": "964b327c4effc165624d160cdf2ee96c"
+  },
+  "textures/painted_wooden_shelves_arm_1k.jpg": {
+    "size": 734506,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_shelves/painted_wooden_shelves_arm_1k.jpg",
+    "md5": "e97521e691aa2c5c15fa5634e7bdef8a"
+  },
+  "textures/painted_wooden_shelves_diff_1k.jpg": {
+    "size": 509573,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_shelves/painted_wooden_shelves_diff_1k.jpg",
+    "md5": "42dc5354c0626a2e13619f8df6fc260f"
+  },
+  "model.gltf": {
+    "size": 2858,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_shelves/painted_wooden_shelves_1k.gltf",
+    "md5": "00af5933b9b5abbc4cad88eede28225c"
+  }
+}

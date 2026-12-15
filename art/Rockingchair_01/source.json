@@ -1,0 +1,27 @@
+{
+  "textures/Rockingchair_01_diff_1k.jpg": {
+    "size": 138197,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Rockingchair_01/Rockingchair_01_diff_1k.jpg",
+    "md5": "39a5b09e0349f2dc6892d4c827c1cc45"
+  },
+  "textures/Rockingchair_01_nor_gl_1k.jpg": {
+    "size": 146964,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Rockingchair_01/Rockingchair_01_nor_gl_1k.jpg",
+    "md5": "35bb8e3e3395cd6e189110b1c04caf59"
+  },
+  "textures/Rockingchair_01_arm_1k.jpg": {
+    "size": 125152,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/Rockingchair_01/Rockingchair_01_arm_1k.jpg",
+    "md5": "a3c5ee77580f0d833d643394baa00716"
+  },
+  "Rockingchair_01.bin": {
+    "size": 391740,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/Rockingchair_01/Rockingchair_01.bin",
+    "md5": "cd7cd396a8acd87802321d51cbe79725"
+  },
+  "model.gltf": {
+    "size": 2712,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/Rockingchair_01/Rockingchair_01_1k.gltf",
+    "md5": "be16c0788ccab5a881425e8b2857439d"
+  }
+}

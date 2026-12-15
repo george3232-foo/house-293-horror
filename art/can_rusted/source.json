@@ -1,0 +1,27 @@
+{
+  "textures/can_rusted_diff_1k.jpg": {
+    "size": 739913,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_diff_1k.jpg",
+    "md5": "24b33db877edaec5188dce65173c0b21"
+  },
+  "textures/can_rusted_nor_gl_1k.jpg": {
+    "size": 663638,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_nor_gl_1k.jpg",
+    "md5": "ed5ad746cce6b3c445a38027ff362c15"
+  },
+  "can_rusted.bin": {
+    "size": 97440,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/can_rusted/can_rusted.bin",
+    "md5": "a94d22d809af22247da3db093645a1d7"
+  },
+  "textures/can_rusted_arm_1k.jpg": {
+    "size": 609708,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/can_rusted/can_rusted_arm_1k.jpg",
+    "md5": "c0244295d1e9d94070676a1bcd72c482"
+  },
+  "model.gltf": {
+    "size": 2990,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/can_rusted/can_rusted_1k.gltf",
+    "md5": "7c889968e168cac6b98bf4b08af35fd9"
+  }
+}

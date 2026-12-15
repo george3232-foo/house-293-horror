@@ -1,0 +1,27 @@
+{
+  "textures/portable_cassette_player_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_nor_gl_1k.jpg",
+    "md5": "48df539728df6b09fd4ef5117cce2e27",
+    "size": 497524
+  },
+  "textures/portable_cassette_player_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_diff_1k.jpg",
+    "md5": "323349def54ee5749dc320a74fe65021",
+    "size": 612766
+  },
+  "textures/portable_cassette_player_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/portable_cassette_player/portable_cassette_player_arm_1k.jpg",
+    "md5": "35f36cda3bb1c57c4b92606982edb06e",
+    "size": 924333
+  },
+  "portable_cassette_player.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/portable_cassette_player/portable_cassette_player.bin",
+    "md5": "7e74f60140745a98db2058cb0abe5ff9",
+    "size": 511012
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/portable_cassette_player/portable_cassette_player_1k.gltf",
+    "md5": "e609ba3e35c85984515c94fa22c58a61",
+    "size": 9340
+  }
+}

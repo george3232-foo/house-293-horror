@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_wooden_floor_02/old_wooden_floor_02_diff_1k.jpg",
+    "md5": "c3f6b1d3e8853b0fa46c49382e352da7",
+    "size": 845402
+  },
+  "nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_wooden_floor_02/old_wooden_floor_02_nor_gl_1k.jpg",
+    "md5": "b3376138dd783d331e063fc38115f30d",
+    "size": 526712
+  },
+  "arm.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/old_wooden_floor_02/old_wooden_floor_02_arm_1k.jpg",
+    "md5": "ad90dc186d6afd4e4a18962d99643bdb",
+    "size": 472555
+  }
+}

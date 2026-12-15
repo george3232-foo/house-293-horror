@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 366553,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/distressed_painted_planks/distressed_painted_planks_diff_1k.jpg",
+    "md5": "5c877bc4140e757955f37de588494115"
+  },
+  "nor_gl.jpg": {
+    "size": 424390,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/distressed_painted_planks/distressed_painted_planks_nor_gl_1k.jpg",
+    "md5": "b17446b5de44cb2148c13639c3356fbe"
+  },
+  "arm.jpg": {
+    "size": 368878,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/distressed_painted_planks/distressed_painted_planks_arm_1k.jpg",
+    "md5": "a808a2b9d41dfe12470e408a9f4ed281"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "textures/throw_pillows_01_rough_1k.jpg": {
+    "size": 339241,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_rough_1k.jpg",
+    "md5": "47b3576090f2b98a9d18bd9bbd5265ab"
+  },
+  "textures/throw_pillows_01_diff_1k.jpg": {
+    "size": 299887,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_diff_1k.jpg",
+    "md5": "8e140f48bf4a9c48ccca4ecc941bba19"
+  },
+  "throw_pillows_01.bin": {
+    "size": 146012,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/throw_pillows_01/throw_pillows_01.bin",
+    "md5": "dd26dd164ecfa138e0bb51d94a4197ed"
+  },
+  "textures/throw_pillows_01_nor_gl_1k.jpg": {
+    "size": 404720,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/throw_pillows_01/throw_pillows_01_nor_gl_1k.jpg",
+    "md5": "0a57d294ef66db004709f76a961a5f7b"
+  },
+  "model.gltf": {
+    "size": 4548,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/throw_pillows_01/throw_pillows_01_1k.gltf",
+    "md5": "ffffc13de5ce464056e24217dc565d19"
+  }
+}

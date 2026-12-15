@@ -1,0 +1,27 @@
+{
+  "textures/painted_wooden_table_nor_gl_1k.jpg": {
+    "size": 603760,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_table/painted_wooden_table_nor_gl_1k.jpg",
+    "md5": "d1474ded60a288e50e884eaa2356046f"
+  },
+  "textures/painted_wooden_table_diff_1k.jpg": {
+    "size": 497417,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_table/painted_wooden_table_diff_1k.jpg",
+    "md5": "3a253099ecc035aa80f3ae633e55e561"
+  },
+  "painted_wooden_table.bin": {
+    "size": 25552,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/painted_wooden_table/painted_wooden_table.bin",
+    "md5": "c16d1a074ea0c6c3261b0deceef852f7"
+  },
+  "textures/painted_wooden_table_arm_1k.jpg": {
+    "size": 649934,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/painted_wooden_table/painted_wooden_table_arm_1k.jpg",
+    "md5": "37ccff67b9d7a02199124d784995e89b"
+  },
+  "model.gltf": {
+    "size": 2830,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/painted_wooden_table/painted_wooden_table_1k.gltf",
+    "md5": "081543cfe302f198aaf2e49f80ab6e31"
+  }
+}

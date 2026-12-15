@@ -1,0 +1,37 @@
+{
+  "textures/ceiling_fan_emissive_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_emissive_1k.jpg",
+    "md5": "778d0adc5af793919e26c21da0d18032",
+    "size": 36867
+  },
+  "textures/ceiling_fan_spec_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_spec_1k.jpg",
+    "md5": "7ba7036733c1e57ed3e9c3f01ac056ca",
+    "size": 26647
+  },
+  "textures/ceiling_fan_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_nor_gl_1k.jpg",
+    "md5": "c81e02695e4c8528b192b458f2db23c2",
+    "size": 390818
+  },
+  "textures/ceiling_fan_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_diff_1k.jpg",
+    "md5": "75f1c808dcd3ba2d7c22b00c724105b0",
+    "size": 392243
+  },
+  "textures/ceiling_fan_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/ceiling_fan/ceiling_fan_arm_1k.jpg",
+    "md5": "d1356bc14a05ecc25ae96d093e43c546",
+    "size": 566114
+  },
+  "ceiling_fan.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/ceiling_fan/ceiling_fan.bin",
+    "md5": "f073b4dd387c8a6f9374307fc4b6f1df",
+    "size": 455032
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/ceiling_fan/ceiling_fan_1k.gltf",
+    "md5": "c5ec36847eb915c1cc924a70edd88854",
+    "size": 4777
+  }
+}

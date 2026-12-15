@@ -1,0 +1,27 @@
+{
+  "textures/carved_wooden_elephant_nor_gl_1k.jpg": {
+    "size": 564625,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/carved_wooden_elephant/carved_wooden_elephant_nor_gl_1k.jpg",
+    "md5": "5e512920c44490d06f5f0116b9dcaa6d"
+  },
+  "textures/carved_wooden_elephant_rough_1k.jpg": {
+    "size": 648726,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/carved_wooden_elephant/carved_wooden_elephant_rough_1k.jpg",
+    "md5": "711a67787c1e0a1bd6fde82ac8c71aa6"
+  },
+  "textures/carved_wooden_elephant_diff_1k.jpg": {
+    "size": 578022,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/carved_wooden_elephant/carved_wooden_elephant_diff_1k.jpg",
+    "md5": "40a5db4e497b0bd9df48800c5ff89376"
+  },
+  "carved_wooden_elephant.bin": {
+    "size": 69760,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/carved_wooden_elephant/carved_wooden_elephant.bin",
+    "md5": "5cd91fb8045cc4bbfa0248b8d2f96b5d"
+  },
+  "model.gltf": {
+    "size": 2791,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/carved_wooden_elephant/carved_wooden_elephant_1k.gltf",
+    "md5": "7111471b835ce5ca81e7e54cfb4599d5"
+  }
+}

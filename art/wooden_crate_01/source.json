@@ -1,0 +1,27 @@
+{
+  "textures/wooden_crate_01_diff_1k.jpg": {
+    "size": 711292,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+    "md5": "266e0462d06e77c5745f66e89820544f"
+  },
+  "textures/wooden_crate_01_nor_gl_1k.jpg": {
+    "size": 594076,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+    "md5": "e31626a1fcf6f7062c2ffd9fc982b942"
+  },
+  "wooden_crate_01.bin": {
+    "size": 189408,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+    "md5": "8318f76b0c24b5538ce23051dbcb79a0"
+  },
+  "textures/wooden_crate_01_arm_1k.jpg": {
+    "size": 776699,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg",
+    "md5": "67c4aeb1154af98f95516b21ef62291c"
+  },
+  "model.gltf": {
+    "size": 5612,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+    "md5": "33df4d2ae00186d4b64e878466c9e22e"
+  }
+}

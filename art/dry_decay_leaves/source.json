@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_decay_leaves/dry_decay_leaves_diff_1k.jpg",
+    "md5": "195514abaeb19e6766df1c8ba181f29c",
+    "size": 756437
+  },
+  "nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_decay_leaves/dry_decay_leaves_nor_gl_1k.jpg",
+    "md5": "7fe6c1aee86a022636323b017968a8ec",
+    "size": 1072874
+  },
+  "arm.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dry_decay_leaves/dry_decay_leaves_arm_1k.jpg",
+    "md5": "4e0a60db843c06278bcf7d1cbd26325e",
+    "size": 841918
+  }
+}

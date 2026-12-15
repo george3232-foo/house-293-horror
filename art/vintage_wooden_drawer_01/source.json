@@ -1,0 +1,27 @@
+{
+  "textures/vintage_wooden_drawer_01_nor_gl_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_nor_gl_1k.jpg",
+    "md5": "7210d2ca1ee093feb03758e21589c04f",
+    "size": 543379
+  },
+  "textures/vintage_wooden_drawer_01_diff_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_diff_1k.jpg",
+    "md5": "983becd2ca5b299d5ff79b25cafbd78e",
+    "size": 658616
+  },
+  "textures/vintage_wooden_drawer_01_arm_1k.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_arm_1k.jpg",
+    "md5": "c51e23395d1dac759b4e433a54e8f934",
+    "size": 685803
+  },
+  "vintage_wooden_drawer_01.bin": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/vintage_wooden_drawer_01/vintage_wooden_drawer_01.bin",
+    "md5": "61ea9192d2199cd76f54623942b5bde4",
+    "size": 187680
+  },
+  "model.gltf": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/vintage_wooden_drawer_01/vintage_wooden_drawer_01_1k.gltf",
+    "md5": "88e36661f5a778b4b5b2c4a3715c4e11",
+    "size": 11781
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_oak_veneer/red_oak_veneer_diff_1k.jpg",
+    "md5": "7b1e5d04c8511ce69d540c53fcf56ead",
+    "size": 586317
+  },
+  "nor_gl.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_oak_veneer/red_oak_veneer_nor_gl_1k.jpg",
+    "md5": "9362f7ce2a0b1c03c85595c74b576561",
+    "size": 319137
+  },
+  "arm.jpg": {
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/red_oak_veneer/red_oak_veneer_arm_1k.jpg",
+    "md5": "9d309fa85bbcd464b40cea6ae9fa8d6e",
+    "size": 929199
+  }
+}

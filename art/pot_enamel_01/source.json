@@ -1,0 +1,27 @@
+{
+  "textures/pot_enamel_01_arm_1k.jpg": {
+    "size": 497109,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_arm_1k.jpg",
+    "md5": "be7b3e6c51ac6cbead2496bd0db41d00"
+  },
+  "textures/pot_enamel_01_diff_1k.jpg": {
+    "size": 538938,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_diff_1k.jpg",
+    "md5": "e530e70fc13aef9c595162b293b049a0"
+  },
+  "textures/pot_enamel_01_nor_gl_1k.jpg": {
+    "size": 434214,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/pot_enamel_01/pot_enamel_01_nor_gl_1k.jpg",
+    "md5": "8fc58dc6caa2036f83fed505acd66534"
+  },
+  "pot_enamel_01.bin": {
+    "size": 270448,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/pot_enamel_01/pot_enamel_01.bin",
+    "md5": "d8845287663697c274192b8ba35cb7a1"
+  },
+  "model.gltf": {
+    "size": 4018,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/pot_enamel_01/pot_enamel_01_1k.gltf",
+    "md5": "84ddd8d2e210d11788dbcb1670b0e530"
+  }
+}

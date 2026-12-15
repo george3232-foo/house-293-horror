@@ -1,0 +1,27 @@
+{
+  "textures/brass_pot_02_diff_1k.jpg": {
+    "size": 548206,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_02/brass_pot_02_diff_1k.jpg",
+    "md5": "ddf578f47ad5cd0eb158159c8df458f7"
+  },
+  "textures/brass_pot_02_nor_gl_1k.jpg": {
+    "size": 329928,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_02/brass_pot_02_nor_gl_1k.jpg",
+    "md5": "c7b5cde30878f665e7abe4bd52c63349"
+  },
+  "brass_pot_02.bin": {
+    "size": 86816,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/brass_pot_02/brass_pot_02.bin",
+    "md5": "7f36616ebfc02742c0796badfefa0672"
+  },
+  "textures/brass_pot_02_arm_1k.jpg": {
+    "size": 444849,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/brass_pot_02/brass_pot_02_arm_1k.jpg",
+    "md5": "08c640b747223b63d7a50fb24acb7f3c"
+  },
+  "model.gltf": {
+    "size": 2683,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/brass_pot_02/brass_pot_02_1k.gltf",
+    "md5": "97ea07f7de4deb2868c1456789d04107"
+  }
+}

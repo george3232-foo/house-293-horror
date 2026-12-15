@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 899541,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_plaster_wall/patterned_plaster_wall_diff_1k.jpg",
+    "md5": "ad74263385b2a3c3866c4a2eadf0a5cb"
+  },
+  "nor_gl.jpg": {
+    "size": 1032505,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_plaster_wall/patterned_plaster_wall_nor_gl_1k.jpg",
+    "md5": "d0751a83273dc741714a5830e3080802"
+  },
+  "arm.jpg": {
+    "size": 530575,
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/patterned_plaster_wall/patterned_plaster_wall_arm_1k.jpg",
+    "md5": "126efaa9db94bffdd1afafa06630a186"
+  }
+}

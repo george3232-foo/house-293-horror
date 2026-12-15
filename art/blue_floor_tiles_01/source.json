@@ -1,0 +1,17 @@
+{
+  "Diffuse.jpg": {
+    "size": 583318,
+    "md5": "f73a9f0064c1844b20a28981b6ca9e6c",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_floor_tiles_01/blue_floor_tiles_01_diff_1k.jpg"
+  },
+  "nor_gl.jpg": {
+    "size": 707926,
+    "md5": "da86185a95e6e097c631ab50ca48c32e",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_floor_tiles_01/blue_floor_tiles_01_nor_gl_1k.jpg"
+  },
+  "arm.jpg": {
+    "size": 164512,
+    "md5": "509dcce9131c64f47211a416b77056a9",
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_floor_tiles_01/blue_floor_tiles_01_arm_1k.jpg"
+  }
+}
